@@ -1,0 +1,176 @@
+{
+  "appgroup_id": "6a0dace67b4b17e37cd63343",
+  "appgroup_name": "Deodorant-Feier",
+  "apps": {
+    "deodorant_hommage": {
+      "app_id": "6a0dacd29aefda8b2a73107c",
+      "name": "Deodorant-Hommage",
+      "main": false,
+      "controls": {
+        "produkt_name": {
+          "identifier": "produkt_name",
+          "label": "Name des Deodorants",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": true,
+          "in_expert_search": true
+        },
+        "marke": {
+          "identifier": "marke",
+          "label": "Marke",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": true,
+          "in_expert_search": true
+        },
+        "duftrichtung": {
+          "identifier": "duftrichtung",
+          "label": "Duftrichtung",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`/`None`).\n\nThe available options are defined in the `lookup_data` attribute of this control.\n\nThe field value will be the key in this `lookup_data` attribute (or `null`/`None`).\n\nDisplayed as single-select field in HTML pages.",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "lookup_data": {
+            "frisch_zitrus": "Frisch & Zitrus",
+            "blumig": "Blumig",
+            "ozeanisch": "Ozeanisch",
+            "unparfuemiert": "Unparfümiert",
+            "sonstige": "Sonstige",
+            "holzig_wuerzig": "Holzig & Würzig"
+          }
+        },
+        "bewertung": {
+          "identifier": "bewertung",
+          "label": "Bewertung",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "description": "One selected option of multiple available options (or `null`/`None`).\n\nThe available options are defined in the `lookup_data` attribute of this control.\n\nThe field value will be the key in this `lookup_data` attribute (or `null`/`None`).\n\nDisplayed as radio button fields in HTML pages.",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "lookup_data": {
+            "gut": "⭐ Gut",
+            "sehr_gut": "⭐⭐ Sehr gut",
+            "ausgezeichnet": "⭐⭐⭐ Ausgezeichnet",
+            "legendaer": "⭐⭐⭐⭐ Legendär"
+          }
+        },
+        "haltbarkeit_stunden": {
+          "identifier": "haltbarkeit_stunden",
+          "label": "Haltbarkeit (in Stunden)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "description": "A decimal number value (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "precision": null
+        },
+        "besonderheiten": {
+          "identifier": "besonderheiten",
+          "label": "Besonderheiten",
+          "type": "multiplelookup",
+          "subtype": "checkbox",
+          "fulltype": "multiplelookup/checkbox",
+          "description": "Arbitrary number of selected options out of multiple available ones.\n\nThe available options are defined in the `lookup_data` attribute of this control.\n\nThe field value will be a list of keys from this `lookup_data` attribute.\n\nDisplayed as multiple checkbox fields in HTML pages.",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": null,
+          "in_expert_search": true,
+          "lookup_data": {
+            "alkoholfrei": "Alkoholfrei",
+            "vegan": "Vegan",
+            "dermatologisch_getestet": "Dermatologisch getestet",
+            "langzeitschutz": "Langzeitschutz",
+            "natuerliche_inhaltsstoffe": "Natürliche Inhaltsstoffe",
+            "ohne_aluminium": "Ohne Aluminium"
+          }
+        },
+        "lieblingsmoment": {
+          "identifier": "lieblingsmoment",
+          "label": "Mein Lieblingsmoment mit diesem Deodorant",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`/`None`).",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": null,
+          "in_expert_search": true
+        },
+        "empfehlung": {
+          "identifier": "empfehlung",
+          "label": "Ich empfehle dieses Deodorant weiter",
+          "type": "bool",
+          "subtype": null,
+          "fulltype": "bool",
+          "description": "A boolean value, i.e. `true` or `false` (or `null`/`None`).",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": null,
+          "in_expert_search": true
+        },
+        "foto": {
+          "identifier": "foto",
+          "label": "Foto des Deodorants",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file",
+          "description": "An uploaded file (or `null`/`None`).\n\nThe field value will be the URL to download the file in the form `https://test.living-apps.de/files/6a0dacd29aefda8b2a73107c/data/<record-id>/<control-identifier>/<internal-id>` (or `null`/`None`).",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": null,
+          "in_expert_search": true
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Deodorant-Hommage"
+    ]
+  }
+}

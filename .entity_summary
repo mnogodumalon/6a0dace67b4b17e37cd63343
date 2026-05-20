@@ -1,0 +1,1 @@
+- Deodorant-Hommage (deodorant_hommage): produkt_name[string/text], marke[string/text], duftrichtung[lookup/select], bewertung[lookup/radio], haltbarkeit_stunden[number], besonderheiten[multiplelookup/checkbox], lieblingsmoment[string/textarea], empfehlung[bool], foto[file]
